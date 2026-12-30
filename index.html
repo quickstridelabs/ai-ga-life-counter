@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Grand Archive Life Counter · Quickstride Labs</title>
+<meta name="theme-color" content="#101419">
+<link rel="icon" href="/mark.svg"><link rel="stylesheet" href="style.css">
+<meta name="description" content="Track damage and champion life for two Grand Archive TCG players. Includes tabletop mode, undo, match history and a die roller.">
+<link rel="canonical" href="https://quickstridelabs.com/grand-archive/">
+<meta property="og:title" content="Grand Archive Life Counter">
+<meta property="og:description" content="Track damage and champion life for two players on one screen.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://quickstridelabs.com/grand-archive/">
+</head>
+<body>
+<header><div class="brand"><svg viewBox="0 0 40 40" width="38" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 2 34 20 20 38 6 20Z M20 8 25 20 20 32 15 20Z M1 12 20 23 39 12 M1 19 20 30 39 19"/><path fill="currentColor" d="m20 13 3 7-3 6-3-6Z"/></svg><h1>Grand Archive</h1><span>Life counter</span></div><button id="full" aria-label="Toggle fullscreen" title="Fullscreen"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button></header>
+<main></main>
+<nav aria-label="Match controls">
+<button id="undo"><svg viewBox="0 0 24 24"><path d="M9 4 3 10l6 6M3 10h11a7 7 0 0 1 0 14" transform="translate(0 -2)"/></svg>Undo</button>
+<button id="history"><svg viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 2 8M3 4v6h6m3-3v6l4 2"/></svg>History</button>
+<button id="roll" aria-label="Roll a six-sided die" title="Roll a die"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4" transform="rotate(15 12 12)"/><path stroke-width="3" d="M9 7h.01M12 12h.01M15 17h.01"/></svg></button>
+<button id="flip" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M2 10a10 10 0 0 1 17-5l2 3M21 2v6h-6M22 14a10 10 0 0 1-17 5l-2-3M3 22v-6h6"/></svg>Tabletop</button>
+<button id="reset"><svg viewBox="0 0 24 24"><path d="M4 9a9 9 0 1 1 1 9M4 3v6h6"/></svg>Reset</button>
+</nav>
+<dialog><form><h2></h2><div id="body"></div><footer><button type="button" id="cancel">Close</button><button id="ok">Save</button></footer></form></dialog>
+<script src="app.js"></script></body></html>
